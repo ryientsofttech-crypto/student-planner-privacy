@@ -14,20 +14,24 @@
 <body>
 <main>
 <h1>24x7Mate privacy policy</h1>
-<p>Effective 24 December 2026. This policy covers the 24x7Mate - Daily Planner app for Android, <code>com.rysoft.studentplanner</code>. Its earlier name was Student Planner.</p>
-<p><strong>In short:</strong> what you add to the planner stays on your phone. If you turn on app updates, Google Firebase gets an address for your phone so that we can send you notifications. If you speak a plan, your phone's voice service turns it into text, and we never get the sound.</p>
+<p>Effective 27 December 2026. This policy covers the 24x7Mate - Daily Planner app for Android, <code>com.rysoft.studentplanner</code>. Its earlier name was Student Planner.</p>
+<p><strong>In short:</strong> what you add to the planner stays on your phone. App updates are on unless you turn them off. While they are on, Google Firebase has an address for your phone so that we can send you notifications. If you add something by voice, your phone's voice service turns it into text, and we never get the sound.</p>
 
 <h2>What stays on your phone</h2>
-<p>Your plans, routines, classes, attendance, exams, assignments, notes, study plans, reminders and settings are saved only on your phone. So are your name, your course and what your day is like (for example, that you study or work), if you choose to add them. We cannot see any of this. The app also counts how often you use its features, and keeps those counts on your phone.</p>
+<p>Your schedule, routines, classes, attendance, exams, assignments, notes, study plans, reminders and settings are saved only on your phone. So are your name, your course and what your day is like (for example, that you study or work), if you choose to add them. We cannot see any of this. The app also counts how often you use its features, and keeps those counts on your phone.</p>
 <p>There is no account, no advertising and no analytics service in the app.</p>
 
-<h2>App updates, only if you turn them on</h2>
-<p>The app asks whether you want notifications about new versions and important news. If you say yes, Google Firebase Cloud Messaging creates a notification token and an installation ID for the app on your phone. Firebase also receives technical details such as the app version, device model and Android version. We use this only to send you those notifications. It does not include anything you add to the planner.</p>
+<h2>App updates, on unless you turn them off</h2>
+<p>App updates are notifications about new versions and important news. They are on by default. The Welcome page tells you this, and nothing is sent to Firebase before you tap <strong>Start</strong> there. If you already used the app and never chose, the new version first shows a notice on the Today page, where you can turn them off. It contacts Firebase only after that notice is shown. If you said no before, they stay off. Versions 0.6.1 and older turn them on only if you say yes.</p>
+<p>While app updates are on, Google Firebase Cloud Messaging creates a notification token and an installation ID for the app on your phone. Firebase also receives technical details such as the app version, device model and Android version. We use this only to send you those notifications. It does not include anything you add to the planner.</p>
 <p>Google processes this data for us, and it is encrypted while it is being sent. Google explains how in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
-<p>You can turn app updates off at any time in the app's Settings. This deletes the notification token.</p>
+<p>You can turn app updates off at any time in the app's Settings. This deletes the notification token. If your phone is offline, the token is deleted when you next open the app with internet.</p>
 
-<h2>Speaking a plan</h2>
-<p>When you tap <strong>Speak</strong>, the app opens the voice typing window of your phone's own voice service, usually Google. That service listens, turns your voice into text, and may send the sound to its servers. Its own privacy policy applies, such as <a href="https://policies.google.com/privacy">Google's</a>. The app receives only the text and uses it to fill in your plan. It never records, receives or keeps your voice, so it does not ask for microphone permission. In versions without the Speak button, and when you use the mic on your keyboard, your keyboard app handles your voice.</p>
+<h2>Checking for a new version</h2>
+<p>After you tap <strong>Start</strong> on the Welcome page, the app asks Google Play, each time you open it, whether a newer version is available, so that it can show an <strong>Update app</strong> button. For this, Google Play processes device details, the app version and which parts of the app are installed. Google says this data is encrypted, is not passed to third parties and is deleted after a fixed time. It does not include anything you add to the planner. This check is separate from the App updates switch. Google explains it in <a href="https://developer.android.com/guide/playcore/in-app-updates">In-app updates</a>.</p>
+
+<h2>Adding to your schedule by voice</h2>
+<p>When you tap the mic in the text box (the <strong>Speak</strong> button in version 0.6.1), the app opens the voice typing window of your phone's own voice service, usually Google. That service listens, turns your voice into text, and may send the sound to its servers. Its own privacy policy applies, such as <a href="https://policies.google.com/privacy">Google's</a>. The app receives only the text and uses it to fill in your entry. It never records, receives or keeps your voice, so it does not ask for microphone permission. In older versions without either, and when you use the mic on your keyboard, your keyboard app handles your voice.</p>
 
 <h2>Timetables and reports you choose to send</h2>
 <p>You can share your class timetable as a text message. It has the class name, subjects, days and times, and it goes only to the people you send it to, through an app you choose.</p>
@@ -35,21 +39,21 @@
 
 <h2>Permissions</h2>
 <ul>
-  <li><strong>Notifications:</strong> to show your reminders, and app updates if you turned them on.</li>
+  <li><strong>Notifications:</strong> to show your reminders, and app updates unless you turn them off.</li>
   <li><strong>Exact alarms:</strong> to show reminders at the time you chose.</li>
-  <li><strong>Internet:</strong> for app updates only. Reminders work without it.</li>
+  <li><strong>Internet:</strong> for app updates and to check for a new version. Reminders work without it.</li>
 </ul>
 
 <h2>Sharing</h2>
-<p>We do not sell your data. We do not share it with anyone except Google Firebase, as described above.</p>
+<p>We do not sell your data. We do not share it with anyone except Google, through Firebase and Google Play, as described above.</p>
 
 <h2 id="delete">Keeping and deleting your 24x7Mate data</h2>
 <p>Your data stays on your phone until you delete it. To delete everything:</p>
 <ol>
   <li>Open the app and go to <strong>Settings</strong>.</li>
-  <li>Tap <strong>Delete all my data</strong>, then <strong>Delete all</strong>.</li>
+  <li>Tap <strong>Delete all my data</strong>, then <strong>Delete all</strong>. If app updates are on, this needs internet, so that the token can be deleted too.</li>
 </ol>
-<p>This removes everything saved in the app, including your name and attendance, and the notification token. To remove only the token, turn off <strong>App updates</strong> in Settings. Uninstalling the app also removes what is saved on your phone.</p>
+<p>This removes everything saved in the app, including your name and attendance, and the notification token. The app then opens the Welcome page again, and app updates come back on only if you tap <strong>Start</strong> there. To remove only the token, turn off <strong>App updates</strong> in Settings. Uninstalling the app also removes what is saved on your phone.</p>
 <p>If you no longer have the app, or want us to ask Google to delete what Firebase still holds, write to <a href="mailto:student.planner07@gmail.com">student.planner07@gmail.com</a>. We keep no other copy and have no backup, so deleted entries cannot be recovered.</p>
 
 <h2>Age</h2>
